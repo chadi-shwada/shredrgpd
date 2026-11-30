@@ -215,5 +215,12 @@
     "y": 188,
     "size": 104,
     "radius": 28
+  },
+  "decathlon": {
+    "name": "Decathlon",
+    "x": 64,
+    "y": 188,
+    "size": 104,
+    "radius": 28
   }
 }
